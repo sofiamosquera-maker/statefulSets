@@ -6,7 +6,6 @@ on:
   workflow_dispatch:
 jobs:
   deploy:
-    needs: build
     runs-on: ubuntu-latest
     
     steps:
